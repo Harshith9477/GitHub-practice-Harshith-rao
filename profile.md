@@ -1,0 +1,2 @@
+
+My name is Harshith, and I am a B.Tech first-year student at SRM University, Andhra Pradesh. I consider myself a good-natured and disciplined person who believes in honesty, respect, and positive values. I try to treat everyone with kindness and maintain a helpful attitude toward others.I am focused on learning, self-growth, and building a strong future through education and hard work. I believe that consistency, good character, and a positive mindset are the foundations of success, and I strive to improve myself every day both personally and academically.
